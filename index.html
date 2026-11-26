@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Canadian Dream — EXECUTIVE CLASS</title>
 <meta name="description" content="Flashcards de vocabulário para o trabalho e a vida no Canadá, em seis idiomas. Gratuito, no seu ritmo.">
-<link rel="preload" href="decks.json?v=104259ef" as="fetch" crossorigin>
+<link rel="preload" href="decks/index.json?v=b50f2644" as="fetch" crossorigin>
 <link rel="canonical" href="https://executiveclass.ca/vocab-library/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Executive Class">
@@ -363,9 +363,65 @@
 </div>
 
 
-<!-- The flashcards (all decks and cards) live in decks.json. Edit them there, then change DECKS_URL's ?v= code so browsers fetch the new file. -->
+<!-- Flashcards: decks.json is the master copy. After editing it, run tools/build_decks.py, which writes decks/index.json (deck list + light cards for search) and one decks/<slug>.json per deck (full cards, loaded only when that deck is studied). -->
 <script type="text/plain" id="app-code">
 const DECKS = window.__DECKS_DATA;
+
+/* ---------------- Per-deck loading ----------------
+   DECKS starts with light cards (word, definition, part of speech) from decks/index.json:
+   enough for the grid, search, counts, progress and review lists. A deck's full cards
+   (pronunciation, example, translations) are fetched from decks/<file> the first time it is
+   needed and merged into the same card objects, so every saved reference stays valid. */
+const deckLoads = {};
+function ensureDeckLoaded(deck) {
+  if (deck._full) return Promise.resolve(deck);
+  if (!deckLoads[deck.name]) {
+    deckLoads[deck.name] = fetch('decks/' + deck.file + '?v=' + deck.v)
+      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(cards => {
+        cards.forEach((c, i) => { if (deck.cards[i]) Object.assign(deck.cards[i], c); });
+        deck._full = true;
+        return deck;
+      })
+      .catch(err => { delete deckLoads[deck.name]; throw err; });
+  }
+  return deckLoads[deck.name];
+}
+let deckRequestId = 0;
+function withDecks(decks, fn) {
+  const unique = Array.from(new Set(decks.filter(Boolean)));
+  const myId = ++deckRequestId;
+  if (unique.every(d => d._full)) { hideDeckLoading(); fn(); return; }
+  const timer = setTimeout(() => { if (myId === deckRequestId) showDeckLoading('Loading cards…'); }, 250);
+  Promise.all(unique.map(ensureDeckLoaded)).then(() => {
+    clearTimeout(timer);
+    if (myId !== deckRequestId) return;
+    hideDeckLoading();
+    fn();
+  }, () => {
+    clearTimeout(timer);
+    if (myId !== deckRequestId) return;
+    showDeckLoading('These cards could not load. Check your connection and tap the subject again.', true);
+  });
+}
+function showDeckLoading(text, isError) {
+  let el = document.getElementById('deck-loading');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'deck-loading';
+    el.setAttribute('role', 'status');
+    el.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:200;background:#1f2937;color:#fff;padding:.7rem 1.1rem;border-radius:10px;font:500 .88rem "DM Sans",sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.2);max-width:90vw;text-align:center;';
+    document.body.appendChild(el);
+  }
+  el.textContent = text;
+  el.style.display = '';
+  clearTimeout(el._hide);
+  if (isError) el._hide = setTimeout(hideDeckLoading, 6000);
+}
+function hideDeckLoading() {
+  const el = document.getElementById('deck-loading');
+  if (el) el.style.display = 'none';
+}
 
 /* ---------------- Learning Paths (curated sequences through existing decks) ---------------- */
 const LEARNING_PATHS = [
@@ -787,6 +843,16 @@ function getWordOfDayPool() {
 }
 
 function renderWordOfDay() {
+  const pool = getWordOfDayPool();
+  if (pool.length === 0) { renderWordOfDayNow(); return; }
+  const now = new Date();
+  const dayOfYear = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
+  const deck = DECKS.find(d => d.name === pool[dayOfYear % pool.length].deckName);
+  if (!deck || deck._full) { renderWordOfDayNow(); return; }
+  ensureDeckLoaded(deck).then(renderWordOfDayNow, () => {});
+}
+
+function renderWordOfDayNow() {
   const container = document.getElementById('wotd-card');
   if (!container) return;
   const pool = getWordOfDayPool();
@@ -1093,6 +1159,10 @@ function renderReviewView() {
 }
 
 function startReviewSession() {
+  withDecks(getDueReviewItems().map(item => item.deck), startReviewSessionNow);
+}
+
+function startReviewSessionNow() {
   const due = getDueReviewItems();
   if (due.length === 0) return;
   for (let i = due.length - 1; i > 0; i--) {
@@ -1169,13 +1239,18 @@ function renderFavoritesView() {
 }
 
 function startFavoritesSession(startItem) {
+  withDecks(getFavoriteItems().map(item => item.deck), () => startFavoritesSessionNow(startItem));
+}
+
+function startFavoritesSessionNow(startItem) {
   const items = getFavoriteItems();
   if (items.length === 0) return;
   favQueue = items;
   favMode = true;
   reviewMode = false;
   reviewQueue = [];
-  currentCard = startItem ? Math.max(0, favQueue.indexOf(startItem)) : 0;
+  const startKey = startItem && startItem.card ? cardKey(startItem.deck.name, startItem.card.w) : null;
+  currentCard = startKey ? Math.max(0, favQueue.findIndex(it => cardKey(it.deck.name, it.card.w) === startKey)) : 0;
   isFlipped = false;
   typingMode = false;
   workingCards = favQueue.map(item => item.card);
@@ -1336,6 +1411,10 @@ function speakCurrentSentence() {
 }
 
 function openDeck(index, startCard) {
+  withDecks([DECKS[index]], () => openDeckNow(index, startCard));
+}
+
+function openDeckNow(index, startCard) {
   currentDeckIndex = index;
   isFlipped = false;
   typingMode = false;
@@ -2125,7 +2204,7 @@ setLanguage(selectedLang);
 </script>
 <script>
 (function () {
-  var DECKS_URL = 'decks.json?v=104259ef';
+  var DECKS_URL = 'decks/index.json?v=b50f2644';
   var grid = document.getElementById('topic-grid');
   function showLoading() {
     grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem 1rem;color:#6b7280">Loading flashcards…</div>';
