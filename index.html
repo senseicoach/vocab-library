@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Flashcards de vocabulário para o Canadá | Executive Class</title>
 <meta name="description" content="Flashcards de vocabulário para o trabalho e a vida no Canadá, em seis idiomas. Gratuito, no seu ritmo.">
-<link rel="preload" href="decks/index.json?v=b50f2644" as="fetch" crossorigin>
+<link rel="preload" href="decks/index.json?v=5dcd86ac" as="fetch" crossorigin>
 <link rel="canonical" href="https://executiveclass.ca/vocab-library/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Executive Class">
@@ -40,6 +40,7 @@
     --hover-bg: #f4f3ef;
     --divider: #f0ede8;
     --gold-accent: #B08D57;
+    --gold-on-red: #FFE3A3;
     --sage-black: #2E3F36;
     --shadow-sm: 0 8px 20px rgba(0,0,0,.03), 0 2px 4px rgba(0,0,0,.05);
     --shadow-md: 0 16px 40px rgba(0,0,0,.08), 0 4px 10px rgba(0,0,0,.06);
@@ -82,7 +83,7 @@
   .brand-icon { font-size: 2.2rem; margin-bottom: .2rem; filter: drop-shadow(0 2px 6px rgba(0,0,0,.15)); animation: gentle-sway 5s ease-in-out infinite; display: inline-block; }
   @keyframes gentle-sway { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
   .brand-title { font-family: 'Playfair Display', serif; font-size: 1.75rem; font-weight: 700; letter-spacing: .5px; text-shadow: 0 1px 12px rgba(0,0,0,.12); text-transform: uppercase; }
-  .brand-sub { font-size: .7rem; text-transform: uppercase; letter-spacing: .24em; margin-top: 4px; color: var(--gold-accent); }
+  .brand-sub { font-size: .7rem; text-transform: uppercase; letter-spacing: .24em; margin-top: 4px; color: var(--gold-on-red); }
   .brand-stats { margin-top: 1rem; font-size: .78rem; color: rgba(255,255,255,.9); letter-spacing: .03em; padding: .35rem .9rem; background: rgba(255,255,255,.1); border-radius: 20px; backdrop-filter: blur(4px); }
 
   /* ---------- Search bar ---------- */
@@ -138,7 +139,7 @@
   @keyframes card-in { from { opacity: 0; transform: scale(.98) translateY(6px); } to { opacity: 1; transform: scale(1) translateY(0); } }
   .front-inner { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2.2rem 1.75rem; text-align: center; position: relative; min-height: 220px; }
   .f-accent { position: absolute; top: 0; left: 0; right: 0; height: 5px; border-radius: 14px 14px 0 0; }
-  .f-num { position: absolute; top: .9rem; right: 1.1rem; font-size: .72rem; color: var(--border); font-weight: 500; }
+  .f-num { position: absolute; top: .9rem; right: 1.1rem; font-size: .72rem; color: var(--muted); font-weight: 500; }
   .f-word { font-family: 'Playfair Display', serif; font-size: 1.9rem; font-weight: 600; line-height: 1.25; }
   .f-word-row { margin-bottom: .65rem; }
   #audio-btn:hover { background: var(--hover-bg); transform: scale(1.08); }
@@ -195,9 +196,9 @@
     <button data-lang="ja" class="lang-btn" aria-label="Switch to Japanese" style="background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:50%;width:34px;height:34px;font-size:1.15rem;cursor:pointer;display:flex;align-items:center;justify-content:center;">🇯🇵</button>
     <button data-lang="zh" class="lang-btn" aria-label="Switch to Traditional Chinese" style="background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:50%;width:34px;height:34px;font-size:1.15rem;cursor:pointer;display:flex;align-items:center;justify-content:center;">🇹🇼</button>
   </div>
-  <button id="my-progress-btn" style="margin-top:.6rem;background:none;border:none;color:rgba(255,255,255,.55);font-size:.68rem;text-decoration:underline;cursor:pointer;font-family:'DM Sans',sans-serif;">My Progress</button>
-  <div class="brand-credit brand-credit-left" style="position:absolute;left:1rem;bottom:.7rem;z-index:2;text-align:left;font-size:.68rem;line-height:1.35;color:var(--gold-accent);font-family:'DM Sans',sans-serif;"><a href="https://executiveclass.ca/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">executiveclass.ca</a></div>
-  <div class="brand-credit brand-credit-right" style="position:absolute;right:1rem;bottom:.7rem;z-index:2;text-align:right;font-size:.68rem;line-height:1.35;color:var(--gold-accent);font-family:'DM Sans',sans-serif;"><a href="https://executiveclass.ca/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">executiveclass.ca</a></div>
+  <button id="my-progress-btn" style="margin-top:.6rem;background:none;border:none;color:#fff;font-size:.75rem;text-decoration:underline;cursor:pointer;padding:.5rem .8rem;font-family:'DM Sans',sans-serif;">My Progress</button>
+  <div class="brand-credit brand-credit-left" style="position:absolute;left:1rem;bottom:.7rem;z-index:2;text-align:left;font-size:.68rem;line-height:1.35;color:var(--gold-on-red);font-family:'DM Sans',sans-serif;"><a href="https://executiveclass.ca/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">executiveclass.ca</a></div>
+  <div class="brand-credit brand-credit-right" style="position:absolute;right:1rem;bottom:.7rem;z-index:2;text-align:right;font-size:.68rem;line-height:1.35;color:var(--gold-on-red);font-family:'DM Sans',sans-serif;"><a href="https://executiveclass.ca/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">executiveclass.ca</a></div>
 </header>
 
 <div class="search-wrap">
@@ -213,10 +214,10 @@
 <!-- ===== HOME VIEW ===== -->
 <div class="main" id="home-view">
   <div id="view-toggle" style="display:flex;gap:8px;margin-bottom:1rem;flex-wrap:wrap;">
-    <button id="tab-topics" class="view-tab-btn" style="flex:1 1 45%;background:var(--card-white);color:var(--gold-accent);border:1.5px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">📚 Subjects</button>
-    <button id="tab-paths" class="view-tab-btn" style="flex:1 1 45%;background:var(--card-white);color:var(--gold-accent);border:1px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;opacity:.55;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">🗺️ Learning Paths</button>
-    <button id="tab-review" class="view-tab-btn" style="flex:1 1 45%;background:var(--card-white);color:var(--gold-accent);border:1px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;opacity:.55;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">🔁 Review</button>
-    <button id="tab-favorites" class="view-tab-btn" style="flex:1 1 45%;background:var(--card-white);color:var(--gold-accent);border:1px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;opacity:.55;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">⭐ My Words</button>
+    <button id="tab-topics" class="view-tab-btn" style="flex:1 1 45%;background:#FBF4E6;color:#6F5226;border:2px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">📚 Subjects</button>
+    <button id="tab-paths" class="view-tab-btn" style="flex:1 1 45%;background:var(--card-white);color:#5E574B;border:1px solid var(--border);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">🗺️ Learning Paths</button>
+    <button id="tab-review" class="view-tab-btn" style="flex:1 1 45%;background:var(--card-white);color:#5E574B;border:1px solid var(--border);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">🔁 Review</button>
+    <button id="tab-favorites" class="view-tab-btn" style="flex:1 1 45%;background:var(--card-white);color:#5E574B;border:1px solid var(--border);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;">⭐ My Words</button>
   </div>
   <div id="wotd-card" style="margin-bottom:1rem;"></div>
   <div id="continue-banner" style="margin-bottom:1rem;"></div>
@@ -446,7 +447,7 @@ const LEARNING_PATHS = [
     icon: '💼',
     title: 'Getting Hired in Canada',
     description: 'From résumé to offer letter — the full job search sequence.',
-    decks: ['Cover Letter & Résumé', 'LinkedIn', 'LinkedIn Success', 'Networking', 'Interview Questions', 'Interviews', 'Behavioral Interview Questions', 'STAR Method', 'CliftonStrengths Themes', 'Negotiations', 'Onboarding', 'Probation Period', 'Working', 'Certification & Credentialing', 'Reputation', 'Nonprofit Sector Vocabulary']
+    decks: ['Cover Letter & Résumé', 'LinkedIn', 'LinkedIn Success', 'Networking', 'Interview Questions', 'Interviews', 'Behavioural Interview Questions', 'STAR Method', 'CliftonStrengths Themes', 'Negotiations', 'Onboarding', 'Probation Period', 'Working', 'Certification & Credentialing', 'Reputation', 'Nonprofit Sector Vocabulary']
   },
   {
     id: 'becoming-a-manager',
@@ -501,7 +502,7 @@ const LEARNING_PATHS = [
     id: 'exam-prep',
     icon: '🎓',
     title: 'English Exam Prep',
-    description: 'CELPIP, IELTS, and PTE vocabulary plus core grammar review.',
+    description: 'CELPIP, IELTS, PTE, and TOEIC vocabulary plus core grammar review.',
     decks: ['CELPIP Vocabulary', 'IELTS Vocabulary', 'PTE Essential', 'TOEIC Essential', 'TOEIC Office & Personnel', 'TOEIC Commerce & Logistics', 'Confusing Words', 'Linking Words', 'Linking Words 2', 'Verbs & Tenses (Part 1)', 'Verbs & Tenses (Part 2)', 'Pronouns & Determiners', 'Prepositions & Time', 'Punctuation', 'Punctuation 2']
   },
   {
@@ -597,6 +598,21 @@ const LEARNING_PATHS = [
   }
 ];
 
+// Deck colours are used behind white text and for small labels: darken pale ones until they read clearly.
+function readableColor(hex) {
+  const m = /^#([0-9a-f]{6})$/i.exec(hex || '');
+  if (!m) return hex;
+  let rgb = [0, 2, 4].map(i => parseInt(m[1].substr(i, 2), 16));
+  const lum = c => c.map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); })
+    .reduce((sum, v, i) => sum + v * [.2126, .7152, .0722][i], 0);
+  while (1.05 / (lum(rgb) + .05) < 4.5) rgb = rgb.map(v => Math.floor(v * .94));
+  return '#' + rgb.map(v => v.toString(16).padStart(2, '0')).join('');
+}
+
+function escapeHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+function langTag(lang) { return { zh: 'zh-Hant', pt: 'pt-BR' }[lang] || lang; }
+
 function studyCardCount(deck) {
   return deck.cards.filter(c => c.extra !== 'invest').length;
 }
@@ -607,6 +623,67 @@ function getPathDecks(path) {
 
 /* ---------------- Progress tracking (local to this browser/device) ---------------- */
 const PROGRESS_KEY = 'canadianDream_progress_v1';
+
+/* Subjects and cards that were renamed (Canadian spelling, Dec 2026). Saved progress is stored
+   under the old names, so it is moved to the new ones on load and after an import. */
+const RENAMED_DECKS = { 'Behavioral Interview Questions': 'Behavioural Interview Questions' };
+const RENAMED_CARDS = {
+  "Certification & Credentialing::Provisional License": "Certification & Credentialing::Provisional Licence",
+  "Latinate Vocabulary: Formal vs. Everyday::Endeavor": "Latinate Vocabulary: Formal vs. Everyday::Endeavour",
+  "PMP Schedule, Cost & Quality::Resource Leveling": "PMP Schedule, Cost & Quality::Resource Levelling",
+  "TOEIC Office & Personnel::Paycheck": "TOEIC Office & Personnel::Paycheque",
+  "2027 Global Trends::Data-Center Expansion": "2027 Global Trends::Data-Centre Expansion",
+  "Art Principles::Color Theory": "Art Principles::Colour Theory",
+  "Art Principles::Primary Colors": "Art Principles::Primary Colours",
+  "Art Principles::Secondary Colors": "Art Principles::Secondary Colours",
+  "Art Principles::Complementary Colors": "Art Principles::Complementary Colours",
+  "Art Principles::Analogous Colors": "Art Principles::Analogous Colours",
+  "Art Principles::Warm Colors": "Art Principles::Warm Colours",
+  "Art Principles::Cool Colors": "Art Principles::Cool Colours",
+  "Buying a Car::License Plate": "Buying a Car::Licence Plate",
+  "Colours::Gray": "Colours::Grey",
+  "Company Culture::Favoritism": "Company Culture::Favouritism",
+  "Driving::Learner's License": "Driving::Learner's Licence",
+  "Frontier AI::Emergent Behavior": "Frontier AI::Emergent Behaviour",
+  "Interviews::Behavioral Interview": "Interviews::Behavioural Interview",
+  "Market Challenges::Customer behavior changes unexpectedly": "Market Challenges::Customer behaviour changes unexpectedly",
+  "Mental Health::Cognitive Behavioral Therapy": "Mental Health::Cognitive Behavioural Therapy",
+  "Personalities::Honorable": "Personalities::Honourable",
+  "Pregnancy Milestones::Labor": "Pregnancy Milestones::Labour",
+  "STAR Method::⭐ Behavioral Question ⭐": "STAR Method::⭐ Behavioural Question ⭐",
+  "Service Design::Human-Centered Design": "Service Design::Human-Centred Design",
+  "World Cup::Center Back": "World Cup::Centre Back"
+};
+function migrateRenamedProgress() {
+  try {
+    const move = (key, rename) => {
+      const raw = localStorage.getItem(key);
+      if (!raw) return;
+      const data = JSON.parse(raw);
+      let changed = false;
+      Object.keys(data).forEach(k => {
+        const to = rename(k);
+        if (to && to !== k) { if (!data[to]) data[to] = data[k]; delete data[k]; changed = true; }
+      });
+      if (changed) localStorage.setItem(key, JSON.stringify(data));
+    };
+    const renameCard = k => {
+      if (RENAMED_CARDS[k]) return RENAMED_CARDS[k];
+      const at = k.indexOf('::'), deck = k.slice(0, at);
+      return RENAMED_DECKS[deck] ? RENAMED_DECKS[deck] + k.slice(at) : null;
+    };
+    move('canadianDream_progress_v1', k => RENAMED_DECKS[k]);
+    move('canadianDream_started_v1', k => RENAMED_DECKS[k]);
+    move('canadianDream_cardProgress_v1', renameCard);
+    move('canadianDream_favorites_v1', renameCard);
+    const last = JSON.parse(localStorage.getItem('canadianDream_lastDeck_v1') || 'null');
+    if (last && RENAMED_DECKS[last.name]) {
+      last.name = RENAMED_DECKS[last.name];
+      localStorage.setItem('canadianDream_lastDeck_v1', JSON.stringify(last));
+    }
+  } catch (e) {}
+}
+migrateRenamedProgress();
 
 function loadProgress() {
   try {
@@ -637,7 +714,8 @@ function completedCount() {
 
 /* ---------------- Spaced repetition (per-card review tracking) ---------------- */
 const CARD_PROGRESS_KEY = 'canadianDream_cardProgress_v1';
-const REVIEW_INTERVALS_DAYS = [1, 2, 4, 8, 16, 32];
+// "Still Learning" brings a card back the next day; "Got It" rests it for two months.
+const LEARNING_INTERVAL_DAYS = 1;
 const KNOWN_INTERVAL_DAYS = 60;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -664,17 +742,9 @@ function getCardProgressEntry(deckName, word) {
 function markCardStatus(deckName, word, status) {
   const progress = loadCardProgress();
   const key = cardKey(deckName, word);
-  const existing = progress[key];
   const now = Date.now();
-  let stage = (existing && existing.status === status) ? (existing.stage || 0) + 1 : 0;
-  let intervalDays;
-  if (status === 'known') {
-    intervalDays = KNOWN_INTERVAL_DAYS;
-    stage = 0;
-  } else {
-    intervalDays = REVIEW_INTERVALS_DAYS[Math.min(stage, REVIEW_INTERVALS_DAYS.length - 1)];
-  }
-  progress[key] = { status: status, stage: stage, lastReviewed: now, nextReview: now + intervalDays * DAY_MS };
+  const intervalDays = status === 'known' ? KNOWN_INTERVAL_DAYS : LEARNING_INTERVAL_DAYS;
+  progress[key] = { status: status, stage: 0, lastReviewed: now, nextReview: now + intervalDays * DAY_MS };
   saveCardProgress(progress);
 }
 
@@ -698,12 +768,13 @@ function getReviewStats(preloadedProgress) {
   const progress = preloadedProgress || loadCardProgress();
   const now = Date.now();
   let learning = 0, known = 0, due = 0;
-  Object.keys(progress).forEach(key => {
-    const entry = progress[key];
+  DECKS.forEach(deck => deck.cards.forEach(card => {
+    const entry = progress[cardKey(deck.name, card.w)];
+    if (!entry || card.extra === 'invest') return;
     if (entry.status === 'learning') learning++;
     if (entry.status === 'known') known++;
     if (entry.nextReview <= now) due++;
-  });
+  }));
   return { learning: learning, known: known, due: due };
 }
 
@@ -756,7 +827,7 @@ function getFavoriteItems() {
 }
 
 function favoritesCount() {
-  return Object.keys(loadFavorites()).length;
+  return getFavoriteItems().length;
 }
 
 /* ---------------- Streak tracking ---------------- */
@@ -808,7 +879,19 @@ function currentStreak() {
 /* ---------------- Last studied deck (continue where you left off) ---------------- */
 const LAST_DECK_KEY = 'canadianDream_lastDeck_v1';
 
+const STARTED_KEY = 'canadianDream_started_v1';
+function loadStarted() {
+  try { return JSON.parse(localStorage.getItem(STARTED_KEY) || '{}') || {}; } catch (e) { return {}; }
+}
+
 function saveLastDeck(deckName, cardIndex) {
+  if (cardIndex > 0) {
+    const started = loadStarted();
+    if (!started[deckName]) {
+      started[deckName] = true;
+      try { localStorage.setItem(STARTED_KEY, JSON.stringify(started)); } catch (e) {}
+    }
+  }
   try { localStorage.setItem(LAST_DECK_KEY, JSON.stringify({ name: deckName, cardIndex: cardIndex || 0 })); } catch (e) {}
 }
 
@@ -844,12 +927,21 @@ function getWordOfDayPool() {
   return pool;
 }
 
+// One word per calendar day, stepping through the pool so that neighbouring days come from
+// different subjects and every word is reached before any repeats.
+function wordOfDayIndex(size) {
+  const now = new Date();
+  const day = Math.round(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / DAY_MS);
+  const gcd = (a, b) => b ? gcd(b, a % b) : a;
+  let step = 97;
+  while (gcd(step, size) !== 1) step++;
+  return (day * step) % size;
+}
+
 function renderWordOfDay() {
   const pool = getWordOfDayPool();
   if (pool.length === 0) { renderWordOfDayNow(); return; }
-  const now = new Date();
-  const dayOfYear = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
-  const deck = DECKS.find(d => d.name === pool[dayOfYear % pool.length].deckName);
+  const deck = DECKS.find(d => d.name === pool[wordOfDayIndex(pool.length)].deckName);
   if (!deck || deck._full) { renderWordOfDayNow(); return; }
   ensureDeckLoaded(deck).then(renderWordOfDayNow, () => {});
 }
@@ -859,25 +951,23 @@ function renderWordOfDayNow() {
   if (!container) return;
   const pool = getWordOfDayPool();
   if (pool.length === 0) { container.innerHTML = ''; return; }
-  const now = new Date();
-  const start = new Date(now.getFullYear(), 0, 0);
-  const dayOfYear = Math.floor((now - start) / 86400000);
-  const entry = pool[dayOfYear % pool.length];
+  const entry = pool[wordOfDayIndex(pool.length)];
   const card = entry.card;
   container.innerHTML =
     '<div style="background:var(--card-white);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.3rem;box-shadow:var(--shadow-sm);">' +
       '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem;">' +
-        '<div style="font-family:\'Inter\',sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:' + entry.deckColor + ';font-weight:600;">✨ Word of the Day</div>' +
+        '<div style="font-family:\'Inter\',sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:' + readableColor(entry.deckColor) + ';font-weight:600;">✨ Word of the Day</div>' +
         '<button id="wotd-audio-btn" title="Listen" aria-label="Listen to pronunciation" style="background:none;border:1px solid var(--border);border-radius:50%;width:32px;height:32px;min-width:32px;cursor:pointer;font-size:.9rem;display:flex;align-items:center;justify-content:center;">🔊</button>' +
       '</div>' +
       '<div style="display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap;">' +
         '<span style="font-family:\'Playfair Display\',serif;font-weight:600;font-size:1.5rem;color:var(--text);">' + card.w + '</span>' +
         '<span style="color:var(--muted);font-size:.8rem;">' + (card.pos || '') + '</span>' +
       '</div>' +
-      '<div style="color:var(--muted);font-style:italic;font-size:.85rem;margin-bottom:.5rem;">' + card.p + '</div>' +
+      '<div style="color:var(--muted);font-style:italic;font-size:.85rem;margin-bottom:.5rem;">' + (card.p || '') + '</div>' +
+      (selectedLang !== 'en' && card[selectedLang] ? '<div lang="' + langTag(selectedLang) + '" style="color:var(--maple-red);font-size:.85rem;font-weight:500;margin-bottom:.5rem;">' + card[selectedLang] + '</div>' : '') +
       '<div style="color:var(--text);font-size:.92rem;margin-bottom:.5rem;">' + card.d + '</div>' +
       '<div style="color:var(--muted);font-size:.88rem;font-style:italic;">"' + card.s + '"</div>' +
-      '<button id="wotd-deck-link" style="margin-top:.75rem;background:none;border:none;color:' + entry.deckColor + ';font-size:.8rem;font-weight:600;cursor:pointer;text-decoration:underline;padding:0;font-family:\'DM Sans\',sans-serif;">' + entry.deckIcon.split('|')[0] + ' Practice in ' + entry.deckName + ' →</button>' +
+      '<button id="wotd-deck-link" style="margin-top:.75rem;background:none;border:none;color:' + readableColor(entry.deckColor) + ';font-size:.8rem;font-weight:600;cursor:pointer;text-decoration:underline;padding:0;font-family:\'DM Sans\',sans-serif;">' + entry.deckIcon.split('|')[0] + ' Practice in ' + entry.deckName + ' →</button>' +
     '</div>';
   document.getElementById('wotd-audio-btn').onclick = () => {
     currentSpeakWord = card.w;
@@ -909,9 +999,9 @@ function updateHeaderStats() {
   const streak = currentStreak();
   const parts = [];
   const favCount = favoritesCount();
-  if (done > 0) parts.push('<span style="color:var(--gold-accent)">' + done + ' completed</span>');
-  if (streak > 0) parts.push('<span style="color:var(--gold-accent)">🔥 ' + streak + ' day streak</span>');
-  if (favCount > 0) parts.push('<span style="color:var(--gold-accent)">⭐ ' + favCount + ' word' + (favCount === 1 ? '' : 's') + '</span>');
+  if (done > 0) parts.push('<span style="color:var(--gold-on-red)">' + done + ' completed</span>');
+  if (streak > 0) parts.push('<span style="color:var(--gold-on-red)">🔥 ' + streak + ' day streak</span>');
+  if (favCount > 0) parts.push('<span style="color:var(--gold-on-red)">⭐ ' + favCount + ' word' + (favCount === 1 ? '' : 's') + '</span>');
   const statsEl = document.getElementById('header-stats');
   if (parts.length > 0) {
     statsEl.innerHTML = parts.join(' · ');
@@ -924,6 +1014,8 @@ function updateHeaderStats() {
 updateHeaderStats();
 
 let currentDeckIndex = null, currentCard = 0, isFlipped = false;
+let flipTimer = null, typedTimer = null, testTimer = null;
+function clearCardTimers() { clearTimeout(flipTimer); clearTimeout(typedTimer); clearTimeout(testTimer); }
 let reviewMode = false, reviewQueue = [];
 let favMode = false, favQueue = [];
 let filteredDecks = DECKS;
@@ -938,17 +1030,50 @@ function currentSessionDeck() {
 
 function getDeckStatus(deck) {
   if (isDeckComplete(deck.name)) return 'completed';
+  if (loadStarted()[deck.name]) return 'in-progress';
   const cardProgress = loadCardProgress();
   const hasAny = deck.cards.some(c => c.extra !== 'invest' && cardProgress[cardKey(deck.name, c.w)]);
   return hasAny ? 'in-progress' : 'not-started';
 }
 
-function applyFilters() {
-  const q = lastSearchQuery;
-  let base = !q ? DECKS : DECKS.filter(d => {
-    if (d.name.toLowerCase().includes(q)) return true;
-    return d.cards.some(c => c.extra !== 'invest' && ((c.w || '').toLowerCase().includes(q) || (c.d || '').toLowerCase().includes(q)));
+/* ---------------- Search ----------------
+   Ignores accents and capitals, matches from the start of a word ("rent" finds "rental" but not
+   "current"), and also looks at the translations, which load the first time someone searches. */
+const SEARCH_URL = 'decks/search.json?v=9b10b52f';
+let searchLoad = null;
+function loadSearchTranslations() {
+  if (searchLoad) return;
+  searchLoad = fetch(SEARCH_URL)
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(byDeck => {
+      DECKS.forEach(d => (byDeck[d.name] || []).forEach((t, i) => { if (d.cards[i]) { d.cards[i]._t = t; delete d.cards[i]._f; } }));
+      if (lastSearchQuery && activeHomeTab === 'topics') renderGrid();
+    })
+    .catch(() => { searchLoad = null; });
+}
+function foldText(s) {
+  return ' ' + String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
+    .replace(/['’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+function textMatches(folded, q) {
+  // Japanese and Chinese have no spaces between words, so match anywhere in those.
+  return /[\u3040-\u30ff\u3400-\u9fff]/.test(q) ? folded.includes(q.trim()) : folded.includes(q);
+}
+function findCardMatch(deck, q) {
+  return deck.cards.find(c => {
+    if (c.extra === 'invest') return false;
+    if (!c._f) c._f = [c.w, c.d].concat(c._t || []).map(foldText).join(' |');
+    return textMatches(c._f, q);
   });
+}
+
+function applyFilters() {
+  const q = foldText(lastSearchQuery);
+  let base = DECKS;
+  if (q.trim()) {
+    const byName = DECKS.filter(d => textMatches(foldText(d.name), q));
+    base = byName.concat(DECKS.filter(d => !byName.includes(d) && findCardMatch(d, q)));
+  }
   if (statusFilter !== 'all') {
     base = base.filter(d => getDeckStatus(d) === statusFilter);
   }
@@ -977,13 +1102,10 @@ function renderGrid() {
     tile.className = 'tile';
     tile.style.animationDelay = (Math.min(i, 24) * 18) + 'ms';
     let matchHint = '';
-    if (lastSearchQuery && !deck.name.toLowerCase().includes(lastSearchQuery)) {
-      const matchedCard = deck.cards.find(c => c.extra !== 'invest' &&
-        ((c.w || '').toLowerCase().includes(lastSearchQuery) || (c.d || '').toLowerCase().includes(lastSearchQuery))
-      );
-      if (matchedCard) {
-        matchHint = '<div class="tile-match-hint">Includes: ' + matchedCard.w + '</div>';
-      }
+    const q = foldText(lastSearchQuery);
+    if (q.trim() && !textMatches(foldText(deck.name), q)) {
+      const matchedCard = findCardMatch(deck, q);
+      if (matchedCard) matchHint = '<div class="tile-match-hint">Includes: ' + escapeHtml(matchedCard.w) + '</div>';
     }
     tile.innerHTML =
       '<div class="tile-accent" style="background:' + deck.color + '"></div>' +
@@ -998,6 +1120,26 @@ function renderGrid() {
 }
 
 /* ---------------- Learning Paths views ---------------- */
+function showTopicExtras(show) { // Word of the Day and the progress filters belong to the Subjects tab
+  document.getElementById('wotd-card').classList.toggle('hidden', !show);
+  document.getElementById('status-filter-row').classList.toggle('hidden', !show);
+}
+
+// Redraw whichever home tab is open (after progress is imported or reset).
+function refreshHome() {
+  updateHeaderStats();
+  if (activeHomeTab === 'paths') {
+    if (activePathId) { renderPathDetail(activePathId); } else { renderPathList(); }
+  } else if (activeHomeTab === 'review') {
+    renderReviewView();
+  } else if (activeHomeTab === 'favorites') {
+    renderFavoritesView();
+  } else {
+    renderGrid();
+    renderContinueBanner(); renderWordOfDay();
+  }
+}
+
 function showHomeTab(tab) {
   activeHomeTab = tab;
   const topicsBtn = document.getElementById('tab-topics');
@@ -1005,8 +1147,8 @@ function showHomeTab(tab) {
   const reviewBtn = document.getElementById('tab-review');
   const favoritesBtn = document.getElementById('tab-favorites');
   const searchWrap = document.querySelector('.search-wrap');
-  const active = 'background:var(--card-white);color:var(--gold-accent);border:1.5px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:\'DM Sans\',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;';
-  const inactive = 'background:var(--card-white);color:var(--gold-accent);border:1px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:\'DM Sans\',sans-serif;opacity:.55;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;';
+  const active = 'background:#FBF4E6;color:#6F5226;border:2px solid var(--gold-accent);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:\'DM Sans\',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;';
+  const inactive = 'background:var(--card-white);color:#5E574B;border:1px solid var(--border);border-radius:10px;padding:.7rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:\'DM Sans\',sans-serif;display:flex;align-items:center;justify-content:flex-start;gap:.5rem;';
 
   topicsBtn.style.cssText = 'flex:1 1 45%;' + (tab === 'topics' ? active : inactive);
   pathsBtn.style.cssText = 'flex:1 1 45%;' + (tab === 'paths' ? active : inactive);
@@ -1014,9 +1156,11 @@ function showHomeTab(tab) {
   favoritesBtn.style.cssText = 'flex:1 1 45%;' + (tab === 'favorites' ? active : inactive);
 
   searchWrap.classList.add('hidden');
+  showTopicExtras(tab === 'topics');
   document.getElementById('continue-banner').classList.add('hidden');
   document.getElementById('topic-grid').classList.add('hidden');
   document.getElementById('empty-state').classList.add('hidden');
+  if (tab === 'paths') activePathId = null;
   document.getElementById('path-list-view').classList.add('hidden');
   document.getElementById('path-detail-view').classList.add('hidden');
   document.getElementById('review-view').classList.add('hidden');
@@ -1075,6 +1219,8 @@ function renderPathList() {
 
 function openPathDetail(pathId) {
   activePathId = pathId;
+  const st = history.state || {};
+  if (st.path) history.replaceState({ path: pathId }, ''); else history.pushState({ path: pathId }, '');
   document.getElementById('path-list-view').classList.add('hidden');
   document.getElementById('path-detail-view').classList.remove('hidden');
   renderPathDetail(pathId);
@@ -1115,13 +1261,18 @@ function renderPathDetail(pathId) {
   });
   container.innerHTML = html;
   document.getElementById('path-back-btn').onclick = () => {
-    activePathId = null;
-    document.getElementById('path-detail-view').classList.add('hidden');
-    document.getElementById('path-list-view').classList.remove('hidden');
+    if (history.state && history.state.path) history.back(); else closePathDetail();
   };
   container.querySelectorAll('.path-step-btn').forEach(btn => {
     btn.onclick = () => openDeck(parseInt(btn.getAttribute('data-idx'), 10));
   });
+}
+
+function closePathDetail() {
+  activePathId = null;
+  document.getElementById('path-detail-view').classList.add('hidden');
+  document.getElementById('path-list-view').classList.remove('hidden');
+  renderPathList();
 }
 
 function renderReviewView() {
@@ -1180,6 +1331,7 @@ function startReviewSessionNow() {
   typingMode = false;
   workingCards = reviewQueue.map(item => item.card);
   document.querySelector('.search-wrap').classList.add('hidden');
+  enterStudyHistory();
   document.getElementById('home-view').classList.add('hidden');
   document.getElementById('study-main').classList.remove('hidden');
   document.getElementById('study-view').classList.remove('hidden');
@@ -1214,7 +1366,7 @@ function renderFavoritesView() {
     html += '<button class="favorite-item-btn" data-key="' + cardKey(item.deck.name, item.card.w) + '" style="display:flex;align-items:center;gap:.7rem;width:100%;text-align:left;background:var(--card-white);border:1px solid var(--border);border-radius:12px;padding:.7rem .9rem;margin-bottom:.6rem;cursor:pointer;font-family:\'DM Sans\',sans-serif;">' +
       '<span style="font-size:1.1rem;">' + iconDisplay(item.deck.icon) + '</span>' +
       '<span style="flex:1;">' +
-        '<div style="font-weight:600;color:var(--text);font-size:.92rem;">' + item.card.w + '</div>' +
+        '<div style="font-weight:600;color:var(--text);font-size:.92rem;">' + escapeHtml(item.card.w) + '</div>' +
         '<div style="font-size:.72rem;color:var(--muted);">' + item.deck.name + '</div>' +
       '</span>' +
       '<span class="favorite-remove-btn" data-key="' + cardKey(item.deck.name, item.card.w) + '" title="Remove from My Words" aria-label="Remove from My Words" style="color:var(--maple-red);font-size:1.1rem;padding:.2rem .4rem;">★</span>' +
@@ -1257,6 +1409,7 @@ function startFavoritesSessionNow(startItem) {
   typingMode = false;
   workingCards = favQueue.map(item => item.card);
   document.querySelector('.search-wrap').classList.add('hidden');
+  enterStudyHistory();
   document.getElementById('home-view').classList.add('hidden');
   document.getElementById('study-main').classList.remove('hidden');
   document.getElementById('study-view').classList.remove('hidden');
@@ -1275,8 +1428,10 @@ document.getElementById('tab-favorites').onclick = () => showHomeTab('favorites'
 
 document.getElementById('search-input').addEventListener('input', (e) => {
   lastSearchQuery = e.target.value.trim().toLowerCase();
+  if (lastSearchQuery) loadSearchTranslations();
   renderGrid();
 });
+document.getElementById('search-input').addEventListener('focus', loadSearchTranslations);
 
 document.querySelectorAll('.status-filter-btn').forEach(btn => {
   btn.onclick = () => {
@@ -1324,8 +1479,11 @@ function setLanguage(lang) {
     btn.style.background = active ? 'rgba(255,255,255,.9)' : 'rgba(255,255,255,.15)';
     btn.style.border = active ? '2px solid #fff' : '1px solid rgba(255,255,255,.3)';
     btn.style.transform = active ? 'scale(1.08)' : 'scale(1)';
+    btn.setAttribute('aria-pressed', active);
   });
-  if (currentDeckIndex !== null) showCard();
+  const studying = !document.getElementById('study-main').classList.contains('hidden') &&
+    !document.getElementById('study-view').classList.contains('hidden');
+  if (studying) updateTranslation(); else if (activeHomeTab === 'topics') renderWordOfDay();
 }
 
 document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -1334,6 +1492,12 @@ document.querySelectorAll('.lang-btn').forEach(btn => {
 const speechSupported = typeof window.speechSynthesis !== 'undefined';
 const VOICE_KEY = 'canadianDream_voice_v1';
 let preferredVoice = null;
+
+// English voices only, without the joke voices that Macs include (Bells, Zarvox, Bad News...).
+const NOVELTY_VOICES = /^(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|deranged|hysterical|pipe organ)\b/i;
+function isUsableVoice(v) {
+  return !!v.lang && v.lang.toLowerCase().startsWith('en') && !NOVELTY_VOICES.test(v.name);
+}
 
 function pickPreferredVoice() {
   if (!speechSupported) return;
@@ -1346,10 +1510,11 @@ function pickPreferredVoice() {
     if (saved) { preferredVoice = saved; populateVoiceSelect(); return; }
   }
 
-  const maleNameHints = ['daniel', 'alex', 'fred', 'tom', 'aaron', 'arthur', 'gordon', 'oliver', 'male', 'guy', 'ryan', 'eric', 'mark', 'james'];
-  const enVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
-  let match = enVoices.find(v => v.lang.toLowerCase() === 'en-ca' && maleNameHints.some(h => v.name.toLowerCase().includes(h)));
-  if (!match) match = enVoices.find(v => maleNameHints.some(h => v.name.toLowerCase().includes(h)));
+  const maleNameHints = ['daniel', 'alex', 'tom', 'aaron', 'arthur', 'gordon', 'oliver', 'male', 'guy', 'ryan', 'eric', 'mark', 'james'];
+  const enVoices = voices.filter(isUsableVoice);
+  const isMale = v => maleNameHints.some(h => new RegExp('\\b' + h + '\\b').test(v.name.toLowerCase()));
+  let match = enVoices.find(v => v.lang.toLowerCase() === 'en-ca' && isMale(v));
+  if (!match) match = enVoices.find(v => isMale(v));
   if (!match) match = enVoices.find(v => v.lang.toLowerCase() === 'en-ca');
   preferredVoice = match || null;
   populateVoiceSelect();
@@ -1358,7 +1523,7 @@ function pickPreferredVoice() {
 function populateVoiceSelect() {
   const select = document.getElementById('voice-select');
   if (!select || !speechSupported) return;
-  const voices = window.speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+  const voices = window.speechSynthesis.getVoices().filter(isUsableVoice);
   if (voices.length === 0) return;
   const currentURI = preferredVoice ? preferredVoice.voiceURI : null;
   select.innerHTML = voices.map(v =>
@@ -1417,6 +1582,7 @@ function openDeck(index, startCard) {
 }
 
 function openDeckNow(index, startCard) {
+  clearCardTimers();
   currentDeckIndex = index;
   isFlipped = false;
   typingMode = false;
@@ -1424,6 +1590,7 @@ function openDeckNow(index, startCard) {
   reviewQueue = [];
   favMode = false;
   favQueue = [];
+  enterStudyHistory();
   document.getElementById('home-view').classList.add('hidden');
   document.querySelector('.search-wrap').classList.add('hidden');
   document.getElementById('study-main').classList.remove('hidden');
@@ -1471,7 +1638,31 @@ function shuffleDeck() {
   showCard();
 }
 
+/* Phone and browser Back button: opening a deck adds a history step, so Back returns to the
+   list the student came from instead of leaving the app. */
+function enterStudyHistory() {
+  if (!history.state || !history.state.study) history.pushState({ study: true }, '');
+}
 function closeDeck() {
+  if (history.state && history.state.study) history.back(); else closeDeckNow();
+}
+window.addEventListener('popstate', () => {
+  const state = history.state || {};
+  const studying = !document.getElementById('study-main').classList.contains('hidden');
+  if (!document.getElementById('progress-modal-overlay').classList.contains('hidden')) closeProgressModal();
+  if (state.study) {
+    if (!studying) history.replaceState(null, ''); // Forward button: there is no session to return to
+  } else if (studying) {
+    closeDeckNow();
+  } else if (!state.path && activeHomeTab === 'paths' && activePathId) {
+    closePathDetail();
+  }
+});
+if (history.state) history.replaceState(null, ''); // page reloaded in the middle of a deck
+
+function closeDeckNow() {
+  clearCardTimers();
+  deckRequestId++; // ignore a deck that is still loading
   stopSpeaking();
   document.getElementById('study-main').classList.add('hidden');
   document.getElementById('test-view').classList.add('hidden');
@@ -1490,6 +1681,8 @@ function closeDeck() {
   document.getElementById('path-detail-view').classList.add('hidden');
   document.getElementById('review-view').classList.add('hidden');
   document.getElementById('favorites-view').classList.add('hidden');
+  document.getElementById('empty-state').classList.add('hidden');
+  showTopicExtras(activeHomeTab === 'topics');
   if (activeHomeTab === 'paths') {
     if (activePathId) {
       document.getElementById('path-detail-view').classList.remove('hidden');
@@ -1517,17 +1710,24 @@ function closeDeck() {
 document.getElementById('back-btn').onclick = closeDeck;
 document.getElementById('another-btn').onclick = closeDeck;
 document.getElementById('study-paths-link').onclick = () => {
-  activeHomeTab = 'paths';
-  activePathId = null;
+  showHomeTab('paths');
   closeDeck();
 };
 
 function showCard() {
+  clearTimeout(flipTimer);
+  clearTimeout(typedTimer);
   const deck = currentSessionDeck();
   const card = workingCards[currentCard];
-  const color = deck.color;
+  const color = readableColor(deck.color);
   const total = workingCards.length;
 
+  if (reviewMode || favMode) {
+    const icons = deck.icon.split('|');
+    document.getElementById('th-icon').textContent = icons[0];
+    document.getElementById('th-icon-right').textContent = icons[1] || '';
+    document.getElementById('th-name').textContent = (reviewMode ? 'REVIEW · ' : 'MY WORDS · ') + deck.name.toUpperCase();
+  }
   if (!reviewMode && !favMode && currentDeckIndex !== null) saveLastDeck(deck.name, currentCard);
 
   document.getElementById('card-back').style.display = 'none';
@@ -1545,7 +1745,7 @@ function showCard() {
   document.getElementById('prev-btn').disabled = (currentCard === 0);
   document.getElementById('cur').textContent = currentCard + 1;
   document.getElementById('tot').textContent = total;
-  document.getElementById('prog').style.width = ((currentCard / (total - 1)) * 100) + '%';
+  document.getElementById('prog').style.width = (total > 1 ? (currentCard / (total - 1)) * 100 : 100) + '%';
   document.getElementById('prog').style.background = color;
   document.getElementById('f-accent').style.background = color;
   document.getElementById('f-num').textContent = (currentCard + 1) + '/' + total;
@@ -1581,8 +1781,7 @@ function showCard() {
 
   document.getElementById('f-word').textContent = card.w;
   document.getElementById('f-pronun').textContent = card.p || '';
-  const translation = card[selectedLang];
-  document.getElementById('f-translation').textContent = (selectedLang !== 'en' && translation) ? translation : '';
+  updateTranslation();
   document.getElementById('b-word').textContent = card.w + (card.symbol ? ' ' + card.symbol : '');
   document.getElementById('b-pos').textContent = card.pos || 'n.';
   currentSpeakWord = card.w;
@@ -1620,6 +1819,13 @@ function showCard() {
     translationEl.style.display = 'block';
     typingPrompt.style.display = 'none';
   }
+}
+
+function updateTranslation() {
+  const card = workingCards[currentCard];
+  const el = document.getElementById('f-translation');
+  el.lang = langTag(selectedLang);
+  el.textContent = (selectedLang !== 'en' && card && card[selectedLang]) || '';
 }
 
 function updateMarkButtonsUI(deckName, word) {
@@ -1680,7 +1886,7 @@ function flipCard() {
   front.style.transform = 'rotateY(90deg)';
   front.style.opacity = '0';
 
-  setTimeout(() => {
+  flipTimer = setTimeout(() => {
     front.style.display = 'none';
     back.style.display = 'block';
     back.style.transform = 'rotateY(-90deg)';
@@ -1713,6 +1919,8 @@ function showDone() {
   document.getElementById('invest-view').classList.add('hidden');
   document.getElementById('done-view').classList.remove('hidden');
   document.getElementById('prog').style.width = '100%';
+  bumpStreak();
+  updateHeaderStats();
   if (reviewMode) {
     document.getElementById('done-title').textContent = 'Review Complete!';
     document.getElementById('done-sub').textContent = 'You reviewed ' + workingCards.length + ' card' + (workingCards.length === 1 ? '' : 's') + ' from across your library. Nicely done.';
@@ -1733,7 +1941,6 @@ function showDone() {
   document.getElementById('done-sub').textContent = 'You reviewed all ' + workingCards.length + ' cards. Excellent work!';
   const wasAlreadyComplete = isDeckComplete(deck.name);
   markDeckComplete(deck.name);
-  bumpStreak();
   updateHeaderStats();
   if (!wasAlreadyComplete) {
     document.getElementById('done-sub').textContent += ' This topic is now marked complete.';
@@ -1803,7 +2010,10 @@ document.addEventListener('keydown', (e) => {
   if (document.getElementById('study-main').classList.contains('hidden')) return;
   if (document.getElementById('study-view').classList.contains('hidden')) return;
   if (!document.getElementById('progress-modal-overlay').classList.contains('hidden')) return;
-  if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  // Enter and Space on a button or link reached with Tab press that button.
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('button, a')) return;
   if (e.key === ' ' || e.code === 'Space') {
     e.preventDefault();
     if (isFlipped) { nextCard(); } else { flipCard(); }
@@ -1821,6 +2031,11 @@ document.addEventListener('keydown', (e) => {
     toggleCurrentFavorite();
   }
 });
+// After a mouse or touch click, let go of the button so Space and Enter go back to the card.
+document.getElementById('study-view').addEventListener('click', (e) => {
+  const btn = e.detail > 0 && e.target.closest('button');
+  if (btn) btn.blur();
+});
 document.getElementById('restart-btn').onclick = restartDeck;
 document.getElementById('shuffle-btn').onclick = shuffleDeck;
 
@@ -1829,17 +2044,41 @@ document.getElementById('test-me-btn').onclick = () => {
   showCard();
 };
 
+/* Compare typed answers by their letters only: capitals, accents, punctuation, curly quotes,
+   emoji and hyphens don't matter, and American spelling is accepted alongside Canadian. */
+function normalizeAnswer(s) {
+  return String(s).replace(/\([^)]*\)/g, ' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/&/g, ' and ').replace(/['’‘`´]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+    .replace(/our(s|al|able|ism|ing|ed)?\b/g, 'or$1').replace(/centre/g, 'center').replace(/centred/g, 'centered')
+    .replace(/licence/g, 'license').replace(/cheque/g, 'check').replace(/\bgrey\b/g, 'gray')
+    .replace(/ll(ing|ed|er)\b/g, 'l$1').replace(/ /g, '');
+}
+// Cards in the same subject can share a definition ("Country in South America"): any of them is right.
+function acceptedCards(card, deck) {
+  const def = card.d.trim().toLowerCase();
+  return [card].concat(deck.cards.filter(c => c !== card && c.extra !== 'invest' && c.d.trim().toLowerCase() === def));
+}
+function isAnswerRight(typed, card, deck) {
+  const answer = normalizeAnswer(typed);
+  return acceptedCards(card, deck).some(c => normalizeAnswer(c.w) === answer);
+}
+// What to show as the answer: the typed word if it was this card's, otherwise this card's word.
+function shownAnswer(card, typed) {
+  return normalizeAnswer(typed) === normalizeAnswer(card.w) ? card.w : '';
+}
+
 function checkTypedAnswer() {
   const input = document.getElementById('typing-input');
   const feedback = document.getElementById('typing-feedback');
   const card = workingCards[currentCard];
-  const userAnswer = input.value.trim().toLowerCase();
-  if (!userAnswer) return;
-  const correctAnswer = card.w.replace(/\s*\([^)]*\)/g, '').trim().toLowerCase();
+  if (input.disabled || !input.value.trim()) return;
+  const userAnswer = normalizeAnswer(input.value);
+  const correctAnswer = normalizeAnswer(card.w);
+  const okay = isAnswerRight(input.value, card, currentSessionDeck());
   const distance = levenshteinDistance(userAnswer, correctAnswer);
   input.disabled = true;
   document.getElementById('typing-check-btn').style.display = 'none';
-  if (userAnswer === correctAnswer) {
+  if (okay) {
     feedback.textContent = '✓ Correct!';
     feedback.style.color = '#2e7d32';
   } else if (distance <= 2 && correctAnswer.length > 3) {
@@ -1850,7 +2089,7 @@ function checkTypedAnswer() {
     feedback.style.color = 'var(--maple-red)';
   }
   typingMode = false;
-  setTimeout(() => { flipCard(); }, 900);
+  typedTimer = setTimeout(() => { flipCard(); }, 900);
 }
 document.getElementById('typing-check-btn').onclick = checkTypedAnswer;
 document.getElementById('typing-input').addEventListener('keydown', (e) => {
@@ -1909,6 +2148,7 @@ function showInvestScreen() {
 }
 
 function startDeckTest() {
+  clearTimeout(testTimer);
   const deck = DECKS[currentDeckIndex];
   const testable = deck.cards.filter(isTestableCard);
   testQueue = shuffleArr(testable);
@@ -1934,7 +2174,7 @@ function showTestQuestion() {
   input.disabled = false;
   document.getElementById('test-feedback').textContent = '';
   document.getElementById('test-check-btn').style.display = 'inline-flex';
-  document.getElementById('test-check-btn').style.background = deck.color;
+  document.getElementById('test-check-btn').style.background = readableColor(deck.color);
   input.focus();
 }
 
@@ -1942,27 +2182,28 @@ function checkTestAnswer() {
   const input = document.getElementById('test-input');
   const feedback = document.getElementById('test-feedback');
   const card = testQueue[testIndex];
-  const userAnswer = input.value.trim().toLowerCase();
-  if (!userAnswer) return;
-  const correctAnswer = card.w.replace(/\s*\([^)]*\)/g, '').trim().toLowerCase();
+  if (input.disabled || !input.value.trim()) return;
+  const userAnswer = normalizeAnswer(input.value);
+  const correctAnswer = normalizeAnswer(card.w);
   input.disabled = true;
   document.getElementById('test-check-btn').style.display = 'none';
-  if (userAnswer === correctAnswer) {
-    feedback.textContent = '✓ Correct!';
+  const okay = isAnswerRight(input.value, card, DECKS[currentDeckIndex]);
+  if (okay) {
+    feedback.textContent = userAnswer === correctAnswer ? '✓ Correct!' : '✓ Correct! This card was: ' + card.w;
     feedback.style.color = '#2e7d32';
   } else {
     feedback.textContent = '✗ ' + card.w;
     feedback.style.color = 'var(--maple-red)';
     testWrong.push(card);
   }
-  setTimeout(() => {
+  testTimer = setTimeout(() => {
     testIndex++;
     if (testIndex < testQueue.length) {
       showTestQuestion();
     } else {
       finishTestRound();
     }
-  }, 1000);
+  }, okay && card.w !== shownAnswer(card, input.value) ? 1800 : 1000);
 }
 
 function finishTestRound() {
@@ -1987,6 +2228,7 @@ function retryMissedWords() {
 document.getElementById('test-yourself-btn').onclick = startDeckTest;
 document.getElementById('test-hint-btn').onclick = speakCurrentWord;
 document.getElementById('test-skip-btn').onclick = () => {
+  clearTimeout(testTimer);
   document.getElementById('test-view').classList.add('hidden');
   showInvestScreen();
 };
@@ -2016,7 +2258,8 @@ if (!speechSupported) {
 
 function renderProgressModal() {
   const done = DECKS.filter(d => isDeckComplete(d.name));
-  const notDone = DECKS.filter(d => !isDeckComplete(d.name));
+  const inProgress = DECKS.filter(d => getDeckStatus(d) === 'in-progress');
+  const notDone = DECKS.filter(d => getDeckStatus(d) === 'not-started');
   const pct = DECKS.length > 0 ? Math.round((done.length / DECKS.length) * 100) : 0;
   let html =
     '<div style="font-size:.85rem;color:var(--text);font-weight:600;margin-bottom:.4rem;">' + done.length + ' of ' + DECKS.length + ' subjects completed</div>' +
@@ -2039,9 +2282,20 @@ function renderProgressModal() {
     html += '</div>';
   }
 
+  if (inProgress.length > 0) {
+    html += '<div style="font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin-bottom:.5rem;">◐ In Progress (' + inProgress.length + ')</div><div style="margin-bottom:1.2rem;">';
+    inProgress.forEach(deck => {
+      html += '<button class="progress-deck-btn" data-idx="' + DECKS.indexOf(deck) + '" style="display:flex;align-items:center;gap:.5rem;width:100%;text-align:left;background:none;border:none;padding:.4rem 0;cursor:pointer;font-family:\'DM Sans\',sans-serif;">' +
+        '<span style="color:var(--gold-accent);font-size:.8rem;">◐</span>' +
+        '<span style="font-size:.85rem;color:var(--text);">' + deck.name + '</span>' +
+      '</button>';
+    });
+    html += '</div>';
+  }
+
   html += '<div style="font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin-bottom:.5rem;">○ Not Started (' + notDone.length + ')</div>';
   if (notDone.length === 0) {
-    html += '<div style="font-size:.82rem;color:var(--muted);">Every subject is complete!</div>';
+    html += '<div style="font-size:.82rem;color:var(--muted);">' + (inProgress.length ? 'You have started every subject!' : 'Every subject is complete!') + '</div>';
   } else {
     html += '<div>';
     notDone.forEach(deck => {
@@ -2125,7 +2379,8 @@ document.getElementById('export-progress-btn').onclick = () => {
     progress: (() => { try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || '{}'); } catch (e) { return {}; } })(),
     cardProgress: (() => { try { return JSON.parse(localStorage.getItem(CARD_PROGRESS_KEY) || '{}'); } catch (e) { return {}; } })(),
     streak: (() => { try { return JSON.parse(localStorage.getItem(STREAK_KEY) || 'null'); } catch (e) { return null; } })(),
-    favorites: (() => { try { return JSON.parse(localStorage.getItem(FAVORITES_KEY) || '{}'); } catch (e) { return {}; } })()
+    favorites: (() => { try { return JSON.parse(localStorage.getItem(FAVORITES_KEY) || '{}'); } catch (e) { return {}; } })(),
+    started: loadStarted()
   };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
@@ -2163,15 +2418,11 @@ document.getElementById('import-progress-file').addEventListener('change', (e) =
         if (data.cardProgress) localStorage.setItem(CARD_PROGRESS_KEY, JSON.stringify(data.cardProgress));
         if (data.streak) localStorage.setItem(STREAK_KEY, JSON.stringify(data.streak));
         if (data.favorites) localStorage.setItem(FAVORITES_KEY, JSON.stringify(data.favorites));
+        if (data.started) localStorage.setItem(STARTED_KEY, JSON.stringify(data.started));
+        migrateRenamedProgress();
       } catch (err) {}
-      updateHeaderStats();
+      refreshHome();
       renderProgressModal();
-      if (activeHomeTab === 'paths') {
-        if (activePathId) { renderPathDetail(activePathId); } else { renderPathList(); }
-      } else {
-        renderGrid();
-        renderContinueBanner(); renderWordOfDay();
-      }
       alert('Progress imported successfully.');
     } catch (err) {
       alert('Could not read that file — make sure it\'s a progress export from this app.');
@@ -2188,15 +2439,10 @@ document.getElementById('reset-progress-btn').onclick = () => {
       localStorage.removeItem(CARD_PROGRESS_KEY);
       localStorage.removeItem(STREAK_KEY);
       localStorage.removeItem(LAST_DECK_KEY);
+      localStorage.removeItem(STARTED_KEY);
     } catch (e) {}
-    updateHeaderStats();
+    refreshHome();
     renderProgressModal();
-    if (activeHomeTab === 'paths') {
-      if (activePathId) { renderPathDetail(activePathId); } else { renderPathList(); }
-    } else {
-      renderGrid();
-      renderContinueBanner(); renderWordOfDay();
-    }
   }
 };
 
@@ -2206,7 +2452,7 @@ setLanguage(selectedLang);
 </script>
 <script>
 (function () {
-  var DECKS_URL = 'decks/index.json?v=b50f2644';
+  var DECKS_URL = 'decks/index.json?v=5dcd86ac';
   var grid = document.getElementById('topic-grid');
   function showLoading() {
     grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:3rem 1rem;color:#6b7280">Loading flashcards…</div>';
